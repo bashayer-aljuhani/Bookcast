@@ -1,8 +1,8 @@
-import React, { useContext } from 'react';
-import Sidebar from '../components/Dashboard/Sidebar';
-import DashboardMain from '../components/Dashboard/DashboardMain';
+import React, { useContext } from "react";
+import Sidebar from "../Compnents/Dashboard/Sidebar";
+import DashboardMain from "../Compnents/Dashboard/DashboardMain";
 import "../Assets/CSS/User.css";
-import LoginContext from '../Context/LoginContext';
+import LoginContext from "../Context/LoginContext";
 
 function User() {
   const { favorites = [] } = useContext(LoginContext);
